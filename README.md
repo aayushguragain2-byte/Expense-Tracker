@@ -67,20 +67,6 @@ The application provides a centralised dashboard where users can view financial 
 ```text
 ClearLedger/
 │
-├── expense-tracker/              # Separate Python implementation
-│   ├── static/
-│   │   ├── admin.html
-│   │   ├── admin.js
-│   │   ├── app.js
-│   │   ├── auth.js
-│   │   ├── index.html
-│   │   ├── login.html
-│   │   ├── register.html
-│   │   └── style.css
-│   ├── main.py
-│   ├── requirements.txt
-│   └── .gitignore
-│
 ├── server/
 │   ├── auth.ts
 │   └── db.ts
