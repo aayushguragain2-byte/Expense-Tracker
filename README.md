@@ -275,7 +275,7 @@ I'm actively looking for **internships and junior roles** where I can build, tes
 <div align="center">
 
 [![Email](https://img.shields.io/badge/aayushguragain2@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aayushguragain2@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aayush-guragain-a59761375/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aayush-guragain-106514376/)
 
 <br/>
 
